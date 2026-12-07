@@ -1,11 +1,11 @@
-icewm -- history of user-visible changes.  2026-08-06
+icewm -- history of user-visible changes.  2026-12-07
 
-Release icewm-4.1.0 released 2026-08-06
+Release icewm-4.2.0 released 2026-12-07
 ---------------------------------------
 
 git shortlog --no-merges -e -n -w80,6,8 3.9.0...HEAD
 
-Bert Gijsbers <gijsbers@science.uva.nl> (86):
+Bert Gijsbers <gijsbers@science.uva.nl> (103):
       3.9.0
       Drop XPM from rebuild.sh.
       Report failure on /proc/net/dev at most once.
@@ -109,6 +109,34 @@ Bert Gijsbers <gijsbers@science.uva.nl> (86):
       Support QuickSwitchPreview when _XROOTPMAP_ID is undefined.
       Revert "Support QuickSwitchPreview when _XROOTPMAP_ID is undefined."
       Change default for Alpha to false.
+      Prepare 4.1.0 release
+      Version 4.1.0
+      Enable drag-and-drop for the scrollbars in the window list.
+      Avoid reporting errors on non-existent windows from configuration requests
+        for unmanaged windows.
+      When shutting down, don't attempt to free render pictures for destroyed
+        frames.
+      When logging a client message, report drag-and-drop details.
+      Document all the drag-and-drop support in icewm.
+      install cancel-logout_32x32.xpm.
+      Replace old icewm icons with new icons and add 48x48 resolution.
+      fix build for undefined boolStr in LOGEVENTS.
+      When determining if a new toplevel window must not be managed, also
+        examine the _WM_WINDOW_ROLE property, for issue #847. If the role
+        exists, look for the resource res_name.role.doNotManage, where res_name
+        is the name part of the WM_CLASS.
+      replace package libgdk-pixbuf2.0-dev by libgdk-pixbuf-xlib-2.0-dev.
+      Fix the spelling of around, specify and through.
+      fix spelling of command.
+      Fix spelling of Unexpected and of menus.
+      Add ko-fi.
+      update the pot files.
+
+Peter Andreasen <noesgaard@gmail.com> (4):
+      Translated using Weblate (Danish)
+      Translated using Weblate (Danish)
+      Translated using Weblate (Danish)
+      Translated using Weblate (Danish)
 
 dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> (4):
       Bump actions/checkout from 5 to 6
@@ -116,15 +144,21 @@ dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> (4):
       Bump actions/checkout from 6 to 7
       Bump actions/checkout from 6 to 7 (#840)
 
+openSUSE Weblate <weblate-noreply@opensuse.org> (4):
+      Update translation files
+      Update translation files
+      Update translation files
+      Update translation files
+
+Dmitriy Khanzhin <jinn@altlinux.org> (3):
+      Translated using Weblate (Russian)
+      Add cancel-logout_32x32.xpm icon (#842)
+      Set MailboxStatus window adapted to icon size (#843)
+
 Eduard Bloch <blade@debian.org> (3):
       Avoid autoreconf failure on existence of nasty tags
       Eliminate dead code
       Make menu arrow size relative to icon size
-
-Peter Andreasen <noesgaard@gmail.com> (3):
-      Translated using Weblate (Danish)
-      Translated using Weblate (Danish)
-      Translated using Weblate (Danish)
 
 Cyber Neko <CyberNeko.AI@gmail.com> (2):
       Translated using Weblate (Chinese (China) (zh_CN))
@@ -134,13 +168,17 @@ Eugene Krater <lachend@gmail.com> (2):
       Translated using Weblate (Ukrainian)
       Translated using Weblate (Ukrainian)
 
+Freek de Kruijf <freek@opensuse.org> (2):
+      Translated using Weblate (Dutch)
+      Translated using Weblate (Dutch)
+
+Jure Repinc <jlp@holodeck1.com> (2):
+      Translated using Weblate (Slovenian)
+      Translated using Weblate (Slovenian)
+
 Temuri Doghonadze <temuri.doghonadze@gmail.com> (2):
       Translated using Weblate (Georgian)
       Translated using Weblate (Georgian)
-
-openSUSE Weblate <weblate-noreply@opensuse.org> (2):
-      Update translation files
-      Update translation files
 
 Aleksey Fedorov <Aleksejfedorov963@gmail.com> (1):
       Translated using Weblate (Russian)
@@ -157,26 +195,26 @@ Balló György <ballogyor@gmail.com> (1):
 David Medina <medipas@gmail.com> (1):
       Translated using Weblate (Catalan)
 
+Efstathios Iosifidis <eiosifidis@gmail.com> (1):
+      Translated using Weblate (Greek)
+
 Efstathios Iosifidis <eiosifidis@yandex.com> (1):
       Translated using Weblate (Greek)
 
 Ferdinand Galko <galko.ferdinand@gmail.com> (1):
       Translated using Weblate (Slovak)
 
-Freek de Kruijf <freek@opensuse.org> (1):
-      Translated using Weblate (Dutch)
-
 Hugo Carvalho <hugokarvalho@hotmail.com> (1):
       Translated using Weblate (Portuguese)
-
-Jure Repinc <jlp@holodeck1.com> (1):
-      Translated using Weblate (Slovenian)
 
 Luiz Fernando Ranghetti <elchevive68@gmail.com> (1):
       Translated using Weblate (Portuguese (Brazil))
 
 Luna  Jernberg <bittin@opensuse.org> (1):
       Translated using Weblate (Swedish)
+
+Ondrej Jombik <jombik@platon.org> (1):
+      ysvg: unref RsvgHandle, check pixbuf for NULL (#846)
 
 Petteri Aimonen <jpa@git.mail.kapsi.fi> (1):
       Handle string parsing error in _XA_NET_STARTUP_ID
@@ -186,6 +224,12 @@ Yasuhiko Kamata <belphegor@belbel.or.jp> (1):
 
 gijsbers <gijsbers@users.noreply.github.com> (1):
       enable sponsoring
+
+nur hayati <nurhayati-@student.plai.ac.id> (1):
+      Translated using Weblate (Indonesian)
+
+vlendec <vlendec@users.noreply.github.com> (1):
+      Stop the idle handler from re-arming the task pane relayout timer. (#848)
 
 yakup <mtopac2027@gmail.com> (1):
       Translated using Weblate (Turkish)

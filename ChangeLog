@@ -1,5 +1,501 @@
 # created with git log --stat=76 -M -C -500|fmt -sct -w80
 
+commit 137948bf833c0ed03becf7bfd9920b86794d7b9f
+Merge: 17907bde f79f3c31
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Mon Dec 7 23:03:00 2026 +0100
+
+    Merge branch 'icewm-1-4-BRANCH'
+
+commit f79f3c312ae80f479ea4126dcbf551ee81377de4
+Merge: 139b7f1a 8ad22f51
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Mon Dec 7 22:47:08 2026 +0100
+
+    Merge remote-tracking branch 'upstream/icewm-1-4-BRANCH' into
+    icewm-1-4-BRANCH
+
+commit 8ad22f51f348f0754e464a1dd0acc7d1c46cf47e
+Author: openSUSE Weblate <weblate-noreply@opensuse.org>
+Date:   Sun Dec 6 17:47:33 2026 +0000
+
+    Update translation files
+
+    Updated by "Update PO files to match POT (msgmerge)" hook in Weblate.
+
+    Translation: icewm/icewm-1-4-BRANCH
+    Translate-URL: https://l10n.opensuse.org/projects/icewm/icewm-1-4-branch/
+
+ po/ca.po | 4 ++--
+ po/de.po | 4 ++--
+ 2 files changed, 4 insertions(+), 4 deletions(-)
+
+commit 9656be5667afabbced2f28a85611f0f7f928b6b3
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Sun Dec 6 18:47:05 2026 +0100
+
+    update the pot files.
+
+ po/ar.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/ast.po    | 72 ++++++++++++++++++++++++++---------------------------
+ po/be.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/bg.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/ca.po     | 76 ++++++++++++++++++++++++++++----------------------------
+ po/cs.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/da.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/de.po     | 76 ++++++++++++++++++++++++++++----------------------------
+ po/el.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/en.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/eo.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/es.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/fa.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/fi.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/fr.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/he.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/hi.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/hr.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/hu.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/icewm.pot | 74 +++++++++++++++++++++++++++---------------------------
+ po/id.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/ie.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/it.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/ja.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/ka.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/kk.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/ko.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/lt.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/lv.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/mk.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/nb.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/nl.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/nn.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/no.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/pl.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/pt.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/pt_BR.po  | 72 ++++++++++++++++++++++++++---------------------------
+ po/ro.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/ru.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/sk.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/sl.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/sr.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/sv.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/tr.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/uk.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/vi.po     | 72 ++++++++++++++++++++++++++---------------------------
+ po/zh_CN.po  | 72 ++++++++++++++++++++++++++---------------------------
+ po/zh_TW.po  | 72 ++++++++++++++++++++++++++---------------------------
+ 48 files changed, 1733 insertions(+), 1733 deletions(-)
+
+commit 0ca76a2853ffddcbe268ac2f679111ee31cbd500
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Sun Dec 6 18:46:20 2026 +0100
+
+    Add ko-fi.
+
+ .github/FUNDING.yml | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 9282b91da99522102d69f365c071b8110a2ce550
+Author: Jure Repinc <jlp@holodeck1.com>
+Date:   Sat Dec 5 12:08:54 2026 +0000
+
+    Translated using Weblate (Slovenian)
+
+    Currently translated at 100.0% (525 of 525 strings)
+
+ po/sl.po | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 0fe98e3acfd9470c1f768028be6df74368b7d66f
+Author: Freek de Kruijf <freek@opensuse.org>
+Date:   Sat Dec 5 10:36:54 2026 +0000
+
+    Translated using Weblate (Dutch)
+
+    Currently translated at 100.0% (525 of 525 strings)
+
+ po/nl.po | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit c9d47ff6f580d5c937c92790d66b558de2d9471d
+Author: openSUSE Weblate <weblate-noreply@opensuse.org>
+Date:   Fri Dec 4 15:44:09 2026 +0000
+
+    Update translation files
+
+    Updated by "Update PO files to match POT (msgmerge)" hook in Weblate.
+
+    Translation: icewm/icewm-1-4-BRANCH
+    Translate-URL: https://l10n.opensuse.org/projects/icewm/icewm-1-4-branch/
+
+ po/ast.po | 2 +-
+ po/be.po  | 3 ++-
+ po/bg.po  | 2 +-
+ po/el.po  | 7 ++++---
+ po/eo.po  | 2 +-
+ po/hr.po  | 3 ++-
+ po/id.po  | 4 ++--
+ po/nb.po  | 3 ++-
+ po/nn.po  | 3 ++-
+ po/no.po  | 3 ++-
+ po/ro.po  | 3 ++-
+ po/uk.po  | 7 ++++---
+ po/vi.po  | 2 +-
+ 13 files changed, 26 insertions(+), 18 deletions(-)
+
+commit 790f99b0200fb63ea03f15eeb01e52ad2a91d437
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Fri Dec 4 16:43:24 2026 +0100
+
+    Fix spelling of Unexpected and of menus.
+
+ po/ar.po       |  4 ++--
+ po/ast.po      |  4 ++--
+ po/be.po       |  4 ++--
+ po/bg.po       |  4 ++--
+ po/ca.po       |  4 ++--
+ po/cs.po       |  4 ++--
+ po/da.po       |  4 ++--
+ po/de.po       |  4 ++--
+ po/el.po       |  4 ++--
+ po/en.po       |  4 ++--
+ po/eo.po       |  4 ++--
+ po/es.po       |  4 ++--
+ po/fa.po       |  4 ++--
+ po/fi.po       |  4 ++--
+ po/fr.po       |  4 ++--
+ po/he.po       |  4 ++--
+ po/hi.po       |  4 ++--
+ po/hr.po       |  4 ++--
+ po/hu.po       |  4 ++--
+ po/icewm.pot   |  4 ++--
+ po/id.po       |  4 ++--
+ po/ie.po       |  4 ++--
+ po/it.po       |  4 ++--
+ po/ja.po       |  4 ++--
+ po/ka.po       |  4 ++--
+ po/kk.po       |  4 ++--
+ po/ko.po       |  4 ++--
+ po/lt.po       |  4 ++--
+ po/lv.po       |  4 ++--
+ po/mk.po       |  4 ++--
+ po/nb.po       |  4 ++--
+ po/nl.po       |  4 ++--
+ po/nn.po       |  4 ++--
+ po/no.po       |  4 ++--
+ po/pl.po       |  4 ++--
+ po/pt.po       |  4 ++--
+ po/pt_BR.po    |  4 ++--
+ po/ro.po       |  4 ++--
+ po/ru.po       |  4 ++--
+ po/sk.po       |  4 ++--
+ po/sl.po       |  4 ++--
+ po/sr.po       |  4 ++--
+ po/sv.po       |  4 ++--
+ po/tr.po       |  4 ++--
+ po/uk.po       |  4 ++--
+ po/vi.po       |  4 ++--
+ po/zh_CN.po    |  4 ++--
+ po/zh_TW.po    |  4 ++--
+ src/fdomenu.cc | 11 +++++------
+ src/wmmenu.cc  |  2 +-
+ 50 files changed, 102 insertions(+), 103 deletions(-)
+
+commit c4d2003265870d49d301f849efaf93e1915f24c3
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Fri Dec 4 16:42:12 2026 +0100
+
+    fix spelling of command.
+
+ man/icewm-menu-xrandr.pod | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+commit 303af29e2aebb97a17f0f31d6f6da8388a6717af
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Fri Dec 4 15:22:29 2026 +0100
+
+    Fix the spelling of around, specify and through.
+
+ CHANGES                   | 186 +++++++++++++++++++++---------------------
+ doc/icewm.adoc            |   6 +-
+ doc/icewm.md              |   6 +-
+ man/icewm-preferences.pod |   2 +-
+ src/default.h             |   2 +-
+ src/themable.h            |   2 +-
+ 6 files changed, 102 insertions(+), 102 deletions(-)
+
+commit 5fdc6cf6cf32324cc697f70c12f33de2d89da9d7
+Author: nur hayati <nurhayati-@student.plai.ac.id>
+Date:   Thu Dec 3 07:30:20 2026 +0000
+
+    Translated using Weblate (Indonesian)
+
+    Currently translated at 100.0% (525 of 525 strings)
+
+ po/id.po | 16 ++++++++--------
+ 1 file changed, 8 insertions(+), 8 deletions(-)
+
+commit 9b5bec15fd7e6d4beea023563f182689f0b51f1b
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Sun Nov 8 09:41:08 2026 +0100
+
+    replace package libgdk-pixbuf2.0-dev by libgdk-pixbuf-xlib-2.0-dev.
+
+ .github/workflows/cmake.yml | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit 2856891229a36fa691b678db65dc5ed5eb43eab8
+Author: Ondrej Jombik <jombik@platon.org>
+Date:   Sat Nov 7 20:08:42 2026 +0100
+
+    ysvg: unref RsvgHandle, check pixbuf for NULL (#846)
+
+    In the imlib2+librsvg branch of loadsvg() the RsvgHandle is never
+    unreffed; rsvg_handle_close() only finishes parsing. 2000 loads of a
+    48x48 icon grow RSS by 11 kB per load, against 66 bytes per load with
+    the unref. rsvg_handle_get_pixbuf() can also return NULL, for example
+    for an SVG sized 100000x100000, and the result went unchecked into the
+    gdk_pixbuf getters and into g_object_unref(). Also clears the GError
+    that close() may set.
+
+ src/ysvg.cc | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+commit 1fdcef5280a04e13f8b0abe924da84921c0f57bf
+Author: vlendec <vlendec@users.noreply.github.com>
+Date:   Sat Nov 7 20:06:45 2026 +0100
+
+    Stop the idle handler from re-arming the task pane relayout timer. (#848)
+
+    Change TaskBar::relayoutNow() to call TaskPane::relayout() instead
+    of TaskPane::relayoutNow(). Since TaskBar::relayoutNow() runs from
+    YWMApp::handleIdle() on every main loop iteration, this armed the 15ms
+    relayout timer even when nothing needed a relayout. The timer expiry
+    itself caused another idle pass, so icewm woke up every 16ms forever
+    without doing any work. Only go through relayout() when the task pane
+    has a relayout or a regroup pending.
+
+ src/atasks.cc    | 5 +++++
+ src/atasks.h     | 1 +
+ src/wmtaskbar.cc | 2 +-
+ 3 files changed, 7 insertions(+), 1 deletion(-)
+
+commit f210998e34db91242ff0eb65d4d3f7651dca01a0
+Author: Efstathios Iosifidis <eiosifidis@gmail.com>
+Date:   Sun Oct 25 21:31:38 2026 +0000
+
+    Translated using Weblate (Greek)
+
+    Currently translated at 100.0% (525 of 525 strings)
+
+ po/el.po | 20 +++++++++++---------
+ 1 file changed, 11 insertions(+), 9 deletions(-)
+
+commit 2b94455d43f97b0366ad71ef26031b579766b290
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Tue Oct 13 22:51:23 2026 +0200
+
+    When determining if a new toplevel window must not be managed, also
+    examine the _WM_WINDOW_ROLE property, for issue #847. If the role
+    exists, look for the resource res_name.role.doNotManage, where
+    res_name is the name part of the WM_CLASS.
+
+ src/wmmgr.cc | 23 +++++++++++++++++------
+ src/wmmgr.h  |  1 +
+ 2 files changed, 18 insertions(+), 6 deletions(-)
+
+commit 0cd91a3504c7c0683145f371c6a92249eb3117a7
+Author: Dmitriy Khanzhin <jinn@altlinux.org>
+Date:   Sat Sep 19 21:28:30 2026 +0300
+
+    Set MailboxStatus window adapted to icon size (#843)
+
+ src/amailbox.cc | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+commit b79fb5dc67cd1a76ddf3ff344b4adc31ebe03f23
+Author: Peter Andreasen <noesgaard@gmail.com>
+Date:   Mon Sep 14 17:27:16 2026 +0000
+
+    Translated using Weblate (Danish)
+
+    Currently translated at 100.0% (525 of 525 strings)
+
+ po/da.po | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+commit b10050b578c7d7325ee004a64aeb4c945af3dcb8
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Mon Sep 14 11:01:43 2026 +0200
+
+    fix build for undefined boolStr in LOGEVENTS.
+
+ src/logevent.cc | 2 ++
+ 1 file changed, 2 insertions(+)
+
+commit 77971c86a66ecbbf5e0cf966b41a52e7c1b744e3
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Sun Sep 13 18:44:25 2026 +0200
+
+    Replace old icewm icons with new icons and add 48x48 resolution.
+
+ lib/Makefile.am           |   1 +
+ lib/icons/icewm_16x16.png | Bin 777 -> 1598 bytes
+ lib/icons/icewm_32x32.png | Bin 1568 -> 2932 bytes
+ lib/icons/icewm_48x48.png | Bin 0 -> 5145 bytes
+ 4 files changed, 1 insertion(+)
+
+commit f65c17a5085ec776bf37ee984a00110d47252685
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Sun Sep 13 17:14:12 2026 +0200
+
+    install cancel-logout_32x32.xpm.
+
+ lib/Makefile.am | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 4b65ff03e5979cf42f933e99bcabb0e4bf4b41c2
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Sun Sep 13 16:05:58 2026 +0200
+
+    Document all the drag-and-drop support in icewm.
+
+ man/icewm.pod | 37 ++++++++++++++++++++++++++++++-------
+ 1 file changed, 30 insertions(+), 7 deletions(-)
+
+commit 10ab315c7c1824805a5e1184ffe51f68a6d061c5
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Sun Sep 13 16:04:14 2026 +0200
+
+    When logging a client message, report drag-and-drop details.
+
+ src/logevent.cc | 29 ++++++++++++++++++++++++++++-
+ 1 file changed, 28 insertions(+), 1 deletion(-)
+
+commit dbf4e20103515ad98d6e4609e1143623ba4773cd
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Sun Sep 13 16:02:42 2026 +0200
+
+    When shutting down, don't attempt to free render pictures for destroyed
+    frames.
+
+ src/preview.cc | 10 ++++++----
+ 1 file changed, 6 insertions(+), 4 deletions(-)
+
+commit 420927213f3120de470a4abf18ac87915d95309d
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Sun Sep 13 16:01:17 2026 +0200
+
+    Avoid reporting errors on non-existent windows from configuration requests
+    for unmanaged windows.
+
+ src/wmmgr.cc | 21 +++++++++++++--------
+ 1 file changed, 13 insertions(+), 8 deletions(-)
+
+commit 6787ebadfa23f6f5b44cd80f2947adaf41f41c21
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Sun Sep 13 15:59:52 2026 +0200
+
+    Enable drag-and-drop for the scrollbars in the window list.
+
+ src/wmwinlist.cc | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit 371f2f3cc8d4c210d8411da5d315ac8792a280bd
+Author: Dmitriy Khanzhin <jinn@altlinux.org>
+Date:   Sat Sep 12 21:54:57 2026 +0300
+
+    Add cancel-logout_32x32.xpm icon (#842)
+
+    48 colors, 1935 bytes, by jinn-alt.
+
+ lib/icons/cancel-logout_32x32.xpm | 83 +++++++++++++++++++++++++++++++++++
+ 1 file changed, 83 insertions(+)
+
+commit 09b238ee25530158028c1c5eae81d53cf47b7483
+Author: Dmitriy Khanzhin <jinn@altlinux.org>
+Date:   Wed Sep 2 20:13:39 2026 +0000
+
+    Translated using Weblate (Russian)
+
+    Currently translated at 100.0% (525 of 525 strings)
+
+ po/ru.po | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 3a19fee0b5c99573aaf23ded451868d34ce3a972
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Thu Aug 6 23:15:47 2026 +0200
+
+    Version 4.1.0
+
+ VERSION      | 2 +-
+ configure.ac | 8 ++++----
+ 2 files changed, 5 insertions(+), 5 deletions(-)
+
+commit 17907bdef5de6d18f9002a11d5c11abb8c1f6a42
+Author: Bert Gijsbers <gijsbers@science.uva.nl>
+Date:   Thu Aug 6 20:26:34 2026 +0200
+
+    Prepare 4.1.0 release
+
+ AUTHORS      |  16 +-
+ ChangeLog    | 713 +++++++++++++++++++++++++++++--------------------------
+ NEWS         |  56 ++++-
+ README.md    |   2 +-
+ RELEASE.md   |   2 +-
+ VERSION      |   2 +-
+ configure.ac |  10 +-
+ po/ar.po     |  60 ++---
+ po/ast.po    |  60 ++---
+ po/be.po     |  60 ++---
+ po/bg.po     |  60 ++---
+ po/ca.po     |  60 ++---
+ po/cs.po     |  60 ++---
+ po/da.po     |  60 ++---
+ po/de.po     |  60 ++---
+ po/el.po     |  63 ++---
+ po/en.po     |  60 ++---
+ po/eo.po     |  60 ++---
+ po/es.po     |  60 ++---
+ po/fa.po     |  60 ++---
+ po/fi.po     |  60 ++---
+ po/fr.po     |  60 ++---
+ po/he.po     |  60 ++---
+ po/hi.po     |  60 ++---
+ po/hr.po     |  60 ++---
+ po/hu.po     |  60 ++---
+ po/icewm.pot |  62 ++---
+ po/id.po     |  60 ++---
+ po/ie.po     |  60 ++---
+ po/it.po     |  60 ++---
+ po/ja.po     |  60 ++---
+ po/ka.po     |  60 ++---
+ po/kk.po     |  60 ++---
+ po/ko.po     |  60 ++---
+ po/lt.po     |  60 ++---
+ po/lv.po     |  60 ++---
+ po/mk.po     |  60 ++---
+ po/nb.po     |  60 ++---
+ po/nl.po     |  60 ++---
+ po/nn.po     |  60 ++---
+ po/no.po     |  60 ++---
+ po/pl.po     |  60 ++---
+ po/pt.po     |  60 ++---
+ po/pt_BR.po  |  60 ++---
+ po/ro.po     |  60 ++---
+ po/ru.po     |  60 ++---
+ po/sk.po     |  60 ++---
+ po/sl.po     |  60 ++---
+ po/sr.po     |  60 ++---
+ po/sv.po     |  60 ++---
+ po/tr.po     |  60 ++---
+ po/uk.po     |  67 +++---
+ po/vi.po     |  60 ++---
+ po/zh_CN.po  |  60 ++---
+ po/zh_TW.po  |  60 ++---
+ 55 files changed, 1896 insertions(+), 1797 deletions(-)
+
 commit 342c9160ad7d8338ef9754db999b1bfe69bec97e
 Merge: 0f48121a 139b7f1a
 Author: Bert Gijsbers <gijsbers@science.uva.nl>
@@ -5654,304 +6150,3 @@ Date:   Fri Sep 27 19:54:47 2024 +0200
 
  src/fdomenu.cc | 27 ++++++++++++++-------------
  1 file changed, 14 insertions(+), 13 deletions(-)
-
-commit 5d735df293e61fd94e114ef58e800d757f98d01c
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 19:20:39 2024 +0200
-
-    Helper to create locale folder mock
-
-    Can be used while specifying -DLOCDIR=<builddir>/po/playground in
-    development builds.
-
- po/CMakeLists.txt | 7 +++++++
- 1 file changed, 7 insertions(+)
-
-commit 62f7803377df5dcb7b6e71a21b5a9cb2943d1745
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 18:59:11 2024 +0200
-
-    Minor updates
-
- po/de.po | 5304 ++++++++++++++++++++++++++++++----------------------------
- 1 file changed, 2704 insertions(+), 2600 deletions(-)
-
-commit 882a3f540ce19b93219ac5c9aed4b1494824fd5a
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 18:58:26 2024 +0200
-
-    Update CMake requirement to prevent warnings
-
- CMakeLists.txt | 2 +-
- 1 file changed, 1 insertion(+), 1 deletion(-)
-
-commit e4feb39e549c487a8bb03d52d29dbb74efa257d0
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 12:22:01 2024 +0200
-
-    Option to move lone entries to their parent menues.
-
- man/icewm-menu-fdo.pod | 19 ++++++++++++---
- src/fdomenu.cc         | 58 ++++++++++++++++++++++++++++++++++++++++------
- 2 files changed, 67 insertions(+), 10 deletions(-)
-
-commit 5c867d50ba571f196766e340a30d87d776dd3ceb
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 12:21:41 2024 +0200
-
-    Restore option to remove Other menu
-
- man/icewm-menu-fdo.pod | 2 +-
- src/fdomenu.cc         | 6 +++++-
- 2 files changed, 6 insertions(+), 2 deletions(-)
-
-commit a3e98c7bdbdf68a72e7bc008f8602932f3de6bd9
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 10:25:50 2024 +0200
-
-    Drop old Perl based converter (obsolete)
-
- contrib/conv_cat.pl | 158 ------------------------------------------------
- 1 file changed, 158 deletions(-)
-
-commit d688c1ff7f05430e77ca6d34983d90032e357837
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 10:25:30 2024 +0200
-
-    Printing of GenericName
-
- src/fdomenu.cc | 30 ++++++++++++++++++++++++++----
- 1 file changed, 26 insertions(+), 4 deletions(-)
-
-commit b3e2db22bf439dad64a646614d4a3d8294175edc
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 10:11:17 2024 +0200
-
-    Match country-specific languages correctly
-
- src/fdomenu.cc | 101 +++++++++++++++++++++++++++++++----------------------
- 1 file changed, 59 insertions(+), 42 deletions(-)
-
-commit 57c03f6d79f89eae2b0346387248f46733f0bb30
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 08:44:30 2024 +0200
-
-    Fewer stat operations using readdir hints
-
- src/fdomenu.cc | 17 ++++++++++++++---
- 1 file changed, 14 insertions(+), 3 deletions(-)
-
-commit ce23ebaf6c2827e704a2ac5196a9538707afefd2
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 08:22:10 2024 +0200
-
-    Stop storing lookup helper in global member
-
-    Parts can be temporary, and collecting the data when constructing adds
-    more complexity then doing this later when each menu is visited anyway.
-
- src/fdomenu.cc | 80 ++++++++++++++++++------------------------------------
- 1 file changed, 27 insertions(+), 53 deletions(-)
-
-commit e3e326a84626d9902c2cb382635d2c807066627f
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 00:50:37 2024 +0200
-
-    Support --no-sub-cats
-
- src/fdomenu.cc | 31 +++++++++++++++++++------------
- 1 file changed, 19 insertions(+), 12 deletions(-)
-
-commit 5dc130693572386c7176303f4bcbcb207342d9f4
-Author: Eduard Bloch <blade@debian.org>
-Date:   Fri Sep 27 00:38:28 2024 +0200
-
-    Cleaning
-
- src/fdomenu.cc | 14 --------------
- 1 file changed, 14 deletions(-)
-
-commit 2d9f316a95ac2127610b5af22a6c0412920cc8cf
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 22:39:31 2024 +0200
-
-    Rename local DBG macro
-
- src/fdomenu.cc | 14 +++++++-------
- 1 file changed, 7 insertions(+), 7 deletions(-)
-
-commit a306426793ae7c81db7ba2f62e9db161a30e273e
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 22:30:59 2024 +0200
-
-    Implemented execution in Terminal
-
-    Restored terminal lookup code
-
- src/fdomenu.cc | 60 ++++++++++++++++++++++++++++++++++++------------------
- 1 file changed, 40 insertions(+), 20 deletions(-)
-
-commit 5b802bdc3d802ef8226a032a192acc27c83c8a43
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 22:04:38 2024 +0200
-
-    Add extra separator handling
-
- src/fdomenu.cc | 8 +++++++-
- 1 file changed, 7 insertions(+), 1 deletion(-)
-
-commit 1c85f93b2cbc8d9a8f7aacfe1d4a477ce31d9198
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 21:56:16 2024 +0200
-
-    Filter out duplicates where apps declare some intermediate categories
-    as well
-
- src/fdomenu.cc | 37 +++++++++++++++++++++++++++----------
- 1 file changed, 27 insertions(+), 10 deletions(-)
-
-commit 8d3382ba44e4585c3b2f59583694bdc54816f703
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 21:28:32 2024 +0200
-
-    Common DBG macro to turn on/off debug notes
-
- src/fdomenu.cc | 24 ++++++++++--------------
- 1 file changed, 10 insertions(+), 14 deletions(-)
-
-commit c3260fc6bf645ec528d5160c8bcecc81ed2bcab9
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 21:25:00 2024 +0200
-
-    Stop requiring glib in CMake build
-
- src/CMakeLists.txt | 5 -----
- 1 file changed, 5 deletions(-)
-
-commit a350749fe832130808cbec28d8a2949833c0222c
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 21:23:01 2024 +0200
-
-    clang-reformat fdomenu.cc
-
- src/fdomenu.cc | 223 ++++++++++++++++++++++++++++-------------------------
- 1 file changed, 119 insertions(+), 104 deletions(-)
-
-commit 8f33dbe74a3e6c22da30ad028430383bb6dbc061
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 21:19:12 2024 +0200
-
-    Don't recurse for .directory fetching
-
-    Legacy applications used to dump some unmaintained descriptions into
-    such folders in local home. TBD.
-
- src/fdomenu.cc | 50 +++++++++++++++++++++++++++++++-------------------
- 1 file changed, 31 insertions(+), 19 deletions(-)
-
-commit 53e911f40a0accefb86671f6fc915e1b0f192756
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 21:00:55 2024 +0200
-
-    Drop menu info getter
-
-    Was not the best idea.
-
- src/fdomenu.cc | 10 +++++-----
- 1 file changed, 5 insertions(+), 5 deletions(-)
-
-commit d98ce079d7665942817b005461ead04ec90f3567
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 20:29:55 2024 +0200
-
-    Mark submenu labels translateable
-
- contrib/Main_Categories.csv |   14 +
- contrib/conv_cat.py         |   44 +-
- src/fdospecgen.h            | 1383 +++++++++++++++++++++++++++++++++------
- 3 files changed, 1219 insertions(+), 222 deletions(-)
-
-commit 63ca37fb01d55bcea4cdc0a28001c9700bc01db2
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 19:56:47 2024 +0200
-
-    Fallback to directory file base name matching the category name
-
- src/CMakeLists.txt |  3 +++
- src/fdomenu.cc     | 32 +++++++++++++++++++++++++++-----
- 2 files changed, 30 insertions(+), 5 deletions(-)
-
-commit 1c0961021a32b3c182ccc25b99ac35636fdf4bf0
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 17:31:32 2024 +0200
-
-    Work around missing reverse iterator, can be plain C++11 again
-
- src/CMakeLists.txt | 2 +-
- src/fdomenu.cc     | 8 +++++++-
- 2 files changed, 8 insertions(+), 2 deletions(-)
-
-commit 443084f08fcec4c66a361a6334480a44eb30a1ae
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 17:19:21 2024 +0200
-
-    Fix main cat fallback
-
- contrib/conv_cat.py |  2 +-
- src/fdospecgen.h    | 84 ++++++++++++++++++++++++-------------------------
- 2 files changed, 43 insertions(+), 43 deletions(-)
-
-commit 8b75dde4cc5650489022413b08bb1b2cf6cdb5d3
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 16:56:41 2024 +0200
-
-    Attaching menu description, incomplete
-
- src/fdomenu.cc | 69 +++++++++++++++++++++++++++++++++++++++++++++++-------
- 1 file changed, 60 insertions(+), 9 deletions(-)
-
-commit 7e5e19dd9c766e3f3a43298cb05152a13abc22ff
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 11:00:40 2024 +0200
-
-    Simple attempt to get duplicated items in parent nodes
-
- src/fdomenu.cc | 12 ++++++++++--
- 1 file changed, 10 insertions(+), 2 deletions(-)
-
-commit 984970a52b98c194739841be5bbe1245dbe6305e
-Author: Eduard Bloch <blade@debian.org>
-Date:   Thu Sep 26 10:32:56 2024 +0200
-
-    Map unknown subcats to Other main cat
-
- contrib/conv_cat.py | 51 ++++++++++++++++++++++----------------
- src/fdospecgen.h    | 66 ++++++++++++++++++++++++++-----------------------
- 2 files changed, 65 insertions(+), 52 deletions(-)
-
-commit 22c164a1105cd0f92a3f68e35ee110f230a339ae
-Author: Eduard Bloch <blade@debian.org>
-Date:   Wed Sep 25 19:48:48 2024 +0200
-
-    Localized sorting
-
- src/fdomenu.cc | 38 ++++++++++++++++++++++++--------------
- 1 file changed, 24 insertions(+), 14 deletions(-)
-
-commit 06e9e1674aa1458a2f795de0309dfaa27aa62d11
-Author: Eduard Bloch <blade@debian.org>
-Date:   Wed Sep 25 19:03:00 2024 +0200
-
-    Cleanup, fix Other menu population
-
- src/fdomenu.cc | 1098 ++--------------------------------------------------
- 1 file changed, 23 insertions(+), 1075 deletions(-)
-
-commit 89feeb022e6de696eaa96e2c44080e8544f8b490
-Author: Eduard Bloch <blade@debian.org>
-Date:   Wed Sep 25 18:25:47 2024 +0200
-
-    Fixup some of the expansion patterns in the exec string
-
- src/fdomenu.cc | 125 ++++++++++++++++++++++++-----------------------------
- 1 file changed, 56 insertions(+), 69 deletions(-)

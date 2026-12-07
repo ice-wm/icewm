@@ -19,7 +19,7 @@ list, and various other GitHub forks.
 Release
 -------
 
-This is the `icewm-4.1.0` package, released 2026-08-06.  This release, and
+This is the `icewm-4.2.0` package, released 2026-12-07.  This release, and
 the latest version, can be obtained from [GitHub][1], using a command such as:
 
     $> git clone https://github.com/bbidulock/icewm.git
