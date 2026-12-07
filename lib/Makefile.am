@@ -28,6 +28,7 @@ nobase_dist_pkgdata_DATA = \
 	icons/bomb_16x16.xpm \
 	icons/bomb_32x32.xpm \
 	icons/cancel-logout_16x16.xpm \
+	icons/cancel-logout_32x32.xpm \
 	icons/emacs_16x16.xpm \
 	icons/emacs_32x32.xpm \
 	icons/file_16x16.xpm \
@@ -47,6 +48,7 @@ nobase_dist_pkgdata_DATA = \
 	icons/hibernate_32x32.xpm \
 	icons/icewm_16x16.png \
 	icons/icewm_32x32.png \
+	icons/icewm_48x48.png \
 	icons/java_16x16.xpm \
 	icons/java_32x32.xpm \
 	icons/kde_16x16.xpm \
