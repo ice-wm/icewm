@@ -736,16 +736,21 @@ void YWindowManager::handleConfigureRequest(const XConfigureRequestEvent &config
     } else {
         MSG(("root configure request -- client"));
 
-        XWindowChanges xwc;
-        xwc.x = configureRequest.x;
-        xwc.y = configureRequest.y;
-        xwc.width = configureRequest.width;
-        xwc.height = configureRequest.height;
-        xwc.border_width = configureRequest.border_width;
-        xwc.stack_mode = configureRequest.detail;
-        xwc.sibling = configureRequest.above;
+        XWindowChanges xwc = {
+            configureRequest.x,
+            configureRequest.y,
+            configureRequest.width,
+            configureRequest.height,
+            configureRequest.border_width,
+            configureRequest.above,
+            configureRequest.detail,
+        };
+
+        Window ignoring = xapp->ignorable;
+        xapp->ignorable = configureRequest.window;
         XConfigureWindow(xapp->display(), configureRequest.window,
                          configureRequest.value_mask, &xwc);
+        xapp->ignorable = ignoring;
     }
 }
 
@@ -1763,6 +1768,15 @@ setGeo:
     frame->setNormalGeometryOuter(posX, posY, posWidth, posHeight);
 }
 
+bool YWindowManager::notManaging(const char* resource) {
+    WindowOption wo(resource);
+    if (hintOptions)
+        hintOptions->mergeWindowOption(wo, resource, false);
+    if (defOptions)
+        defOptions->mergeWindowOption(wo, resource, false);
+    return wo.hasOption(YFrameWindow::foDoNotManage);
+}
+
 bool YWindowManager::isManageable(Window win, bool mapClient) {
     bool manage = true;
     if (WindowOptions::anyOption(YFrameWindow::foDoNotManage)) {
@@ -1770,12 +1784,14 @@ bool YWindowManager::isManageable(Window win, bool mapClient) {
         if (hint.get(win) &&
             nonempty(hint.res_name) && hint.res_name[0] != '/')
         {
-            WindowOption wo(hint.res_name);
-            if (hintOptions)
-                hintOptions->mergeWindowOption(wo, hint.res_name, false);
-            if (defOptions)
-                defOptions->mergeWindowOption(wo, hint.res_name, false);
-            if (wo.hasOption(YFrameWindow::foDoNotManage))
+            YProperty prop(win, _XA_WM_WINDOW_ROLE, F8, 256, XA_STRING);
+            char* role = prop.data<char>();
+            if (nonempty(role) && *role != '/') {
+                mstring res(hint.res_name, ".", role);
+                if (notManaging(res))
+                    manage = false;
+            }
+            if (manage && notManaging(hint.res_name))
                 manage = false;
             if (manage == false && mapClient)
                 XMapWindow(xapp->display(), win);

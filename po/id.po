@@ -7,9 +7,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: icewm 1.0.9\n"
 "Report-Msgid-Bugs-To: https://github.com/ice-wm/icewm/issues\n"
-"POT-Creation-Date: 2026-08-06 20:19+0200\n"
-"PO-Revision-Date: 2025-09-29 05:59+0000\n"
-"Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
+"POT-Creation-Date: 2026-12-06 18:46+0100\n"
+"PO-Revision-Date: 2026-12-03 10:13+0000\n"
+"Last-Translator: nur hayati <nurhayati-@student.plai.ac.id>\n"
 "Language-Team: Indonesian <https://l10n.opensuse.org/projects/icewm/"
 "icewm-1-4-branch/id/>\n"
 "Language: id\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.13.3\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: src/aapm.cc:113
 #, c-format
@@ -27,7 +27,7 @@ msgstr "Tidak bisa membuka perangkat APM %s"
 #: src/aapm.cc:121 src/aapm.cc:139
 #, c-format
 msgid "Can't ioctl the APM device %s"
-msgstr "Tidak bisa ioctl perangkat APM %s"
+msgstr "Tidak dapat membuka perangkat APM. %s"
 
 #: src/aapm.cc:169
 #, c-format
@@ -41,7 +41,7 @@ msgstr " - Daya"
 # P: Power
 #: src/aapm.cc:203 src/aapm.cc:474 src/aapm.cc:633
 msgid "P"
-msgstr "D"
+msgstr "P"
 
 #: src/aapm.cc:207 src/aapm.cc:448 src/aapm.cc:613 src/aapm.cc:722
 msgid " - Charging"
@@ -50,7 +50,7 @@ msgstr " - Mengisi"
 # C; Charging
 #: src/aapm.cc:209 src/aapm.cc:450 src/aapm.cc:615
 msgid "C"
-msgstr "I"
+msgstr "C"
 
 #: src/aapm.cc:452
 msgid " - Full"
@@ -367,7 +367,7 @@ msgid ""
 "--sep-before\tPrint separator before the contents\n"
 "--sep-after\tPrint separator only after contents\n"
 "--no-sep-others\tLegacy, has no effect\n"
-"--no-sub-cats\tNo additional subcategories, just one level of menues\n"
+"--no-sub-cats\tNo extra subcategories, just one level of menus\n"
 "--flat\t\tDisplay all apps in one layer with category hints\n"
 "--flat-sep=STR\tCategory separator string used in flat mode (default: ' / "
 "')\n"
@@ -420,22 +420,22 @@ msgstr ""
 "Spesifikasi Direktori Dasar XDG:\n"
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: An audio application
-#: src/fdomenu.cc:1164 src/fdospecgen.h:64 src/fdospecgen.h:72
+#: src/fdomenu.cc:1163 src/fdospecgen.h:64 src/fdospecgen.h:72
 #: src/fdospecgen.h:128 src/fdospecgen.h:144 src/fdospecgen.h:260
 #: src/fdospecgen.h:614 src/fdospecgen.h:830 src/fdospecgen.h:884
 #: src/fdospecgen.h:1090
 msgid "Audio"
 msgstr "Audio"
 
-#: src/fdomenu.cc:1165
+#: src/fdomenu.cc:1164
 msgid "Zarathustra"
 msgstr "Zarathustra"
 
-#: src/fdomenu.cc:1261
+#: src/fdomenu.cc:1260
 msgid "System too slow! Failed to load menu content!"
 msgstr "Sistem terlalu lambat! Gagal memuat konten menu!"
 
-#: src/fdomenu.cc:1264
+#: src/fdomenu.cc:1263
 msgid "Please push HERE and retry after some seconds."
 msgstr "Silakan tekan HERE dan coba lagi setelah beberapa detik."
 
@@ -2586,7 +2586,7 @@ msgstr "Kesalahan pada %s '%s'"
 
 #: src/wmmenu.cc:212
 #, c-format
-msgid "Unexepected menu keyword: '%s'"
+msgid "Unexpected menu keyword: '%s'"
 msgstr "Kata kunci menu yang tidak dipilih: '%s'"
 
 #: src/wmmenu.cc:266
@@ -2632,11 +2632,11 @@ msgstr "'%s' waktunya habis!"
 msgid "'%s' produces no output"
 msgstr "'%s' tidak menghasilkan keluaran"
 
-#: src/wmmgr.cc:3723
+#: src/wmmgr.cc:3739
 msgid "Missing program setxkbmap"
 msgstr "Tak ada program setxkbmap"
 
-#: src/wmmgr.cc:3724
+#: src/wmmgr.cc:3740
 msgid "For keyboard switching, please install setxkbmap."
 msgstr "Untuk mengubah papan tik, silakan instal setxkbmap."
 

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: icewm\n"
 "Report-Msgid-Bugs-To: https://github.com/ice-wm/icewm/issues\n"
-"POT-Creation-Date: 2026-08-06 20:19+0200\n"
+"POT-Creation-Date: 2026-12-06 18:46+0100\n"
 "PO-Revision-Date: 2023-03-27 07:14+0000\n"
 "Last-Translator: Kristijan Fremen Velkovski <me@krisfremen.com>\n"
 "Language-Team: Macedonian <https://l10n.opensuse.org/projects/icewm/"
@@ -359,7 +359,7 @@ msgid ""
 "--sep-before\tPrint separator before the contents\n"
 "--sep-after\tPrint separator only after contents\n"
 "--no-sep-others\tLegacy, has no effect\n"
-"--no-sub-cats\tNo additional subcategories, just one level of menues\n"
+"--no-sub-cats\tNo extra subcategories, just one level of menus\n"
 "--flat\t\tDisplay all apps in one layer with category hints\n"
 "--flat-sep=STR\tCategory separator string used in flat mode (default: ' / "
 "')\n"
@@ -377,22 +377,22 @@ msgid ""
 msgstr ""
 
 #. TRANSLATORS: This is a SHORT category menu name from freedesktop.org. Please add compact punctuation if needed but no double-quotes! Hint for the content inside: An audio application
-#: src/fdomenu.cc:1164 src/fdospecgen.h:64 src/fdospecgen.h:72
+#: src/fdomenu.cc:1163 src/fdospecgen.h:64 src/fdospecgen.h:72
 #: src/fdospecgen.h:128 src/fdospecgen.h:144 src/fdospecgen.h:260
 #: src/fdospecgen.h:614 src/fdospecgen.h:830 src/fdospecgen.h:884
 #: src/fdospecgen.h:1090
 msgid "Audio"
 msgstr ""
 
-#: src/fdomenu.cc:1165
+#: src/fdomenu.cc:1164
 msgid "Zarathustra"
 msgstr ""
 
-#: src/fdomenu.cc:1261
+#: src/fdomenu.cc:1260
 msgid "System too slow! Failed to load menu content!"
 msgstr ""
 
-#: src/fdomenu.cc:1264
+#: src/fdomenu.cc:1263
 msgid "Please push HERE and retry after some seconds."
 msgstr ""
 
@@ -2438,7 +2438,7 @@ msgstr "Грешка кај тастерот %s"
 
 #: src/wmmenu.cc:212
 #, fuzzy, c-format
-msgid "Unexepected menu keyword: '%s'"
+msgid "Unexpected menu keyword: '%s'"
 msgstr "Непознато дејство: „%s“"
 
 #: src/wmmenu.cc:266
@@ -2482,11 +2482,11 @@ msgstr ""
 msgid "'%s' produces no output"
 msgstr ""
 
-#: src/wmmgr.cc:3723
+#: src/wmmgr.cc:3739
 msgid "Missing program setxkbmap"
 msgstr ""
 
-#: src/wmmgr.cc:3724
+#: src/wmmgr.cc:3740
 msgid "For keyboard switching, please install setxkbmap."
 msgstr ""
 
